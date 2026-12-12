@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ta">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>திவ்ய பிரபந்தம் · Study</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><span class="eyebrow">நாலாயிர திவ்யப் பிரபந்தம் · படிப்பு நூலகம்</span><h1>திவ்ய பிரபந்தம்</h1><p>மூலச் சொற்கள் மாறாமல். புரிதல் தனியாக.</p></div><span class="local">Read-only library</span></header>
+<nav class="mode-nav"><a href="./" id="libraryMode">நாலாயிரம் நூலகம்</a></nav>
+<section id="verseLibrary" aria-label="நாலாயிர திவ்யப் பிரபந்தம் library">
+<form id="verseSearch" role="search"><label for="verseQuery">பாசுரம் தேடுக · Search the library</label><div class="search-row"><input id="verseQuery" type="search" placeholder="நிதியினை / TKT-1 / TNT-1 / 3.1.2" autocomplete="off"><button>தேடுக</button></div></form>
+<p class="muted">முதல் தாள்: முதல், இரண்டாம் பத்து · இரண்டாம் தாள்: மூன்றாம், நான்காம் பத்து. ஐந்தாம் பத்து: 110 பாசுரங்கள் · நான்காம் தாள்: திருக்குறுந்தாண்டகம், திருநெடுந்தாண்டகம், பெரிய திருமொழித் தேர்வுப் பதிகங்கள். படிக்க ஒரு பதிகத்தைத் தேர்ந்தெடுக்கவும்.</p>
+<nav class="library-views" aria-label="Paper contents"><button data-reading-view="all" class="active">அனைத்தும்</button><button data-reading-view="1A">Paper 1A · முதற்பத்து</button><button data-reading-view="1B">Paper 1B · இரண்டாம் பத்து</button><button data-reading-view="intro">முன்னுரை · நம்மாழ்வார்</button><button data-reading-view="2A">Paper 2A · மூன்றாம் பத்து</button><button data-reading-view="2B">Paper 2B · நான்காம் பத்து</button><button data-reading-view="5">ஐந்தாம் பத்து · Paper 3</button><button data-reading-view="periya">பெரிய திருமொழி</button><button data-reading-view="4">Paper IV · அனைத்தும்</button></nav><p id="readingCoverage" class="muted"></p><div class="browse-row"><label>பிரபந்தம்<select id="versePrabandham"></select></label><label>பத்து<select id="versePatthu"></select></label><label>பதிகம்<select id="versePathigam"></select></label></div>
+<p id="verseStatus" role="status" aria-live="polite"></p><div id="verseResults"></div>
+<article id="verseReader" hidden></article>
+</section>
+<script src="public-app.js"></script><script src="library.js"></script></body></html>
